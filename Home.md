@@ -1,12 +1,16 @@
 # NETGRID player and host guide
 
+**[Play online](https://netgrid-game.de/) · V1.0 Public Beta** · [Windows and Linux downloads](https://github.com/LevelX2/NETGRID/releases) · [Your first game](https://github.com/LevelX2/NETGRID/wiki/Your-first-game)
+
 NETGRID lets you play the classic Netrunner card game in a browser. As the Runner, break into data forts and steal agendas. As the Corp, protect your forts with ICE and advance agendas before the Runner finds them.
 
 Play on a **phone, tablet or desktop**. Use touch controls to arrange your cards, or move the game log and card preview to a second monitor. [See how the board adapts to your screen](https://github.com/LevelX2/NETGRID/wiki/Your-first-game#phones-tablets-and-desktops).
 
-**Received a game link?** Open it in your browser. If the server requires a sign-in, use your account for that server. Ask the host for an account invitation if you still need to register.
+**New to the beta?** Click **Play online** above and choose **Register**. Pick a username, display name and password. You’re signed in automatically. You don’t need an invitation code or a download. If all slots are taken, you can still register and [wait for a slot](https://github.com/LevelX2/NETGRID/wiki/FAQ-and-troubleshooting#what-if-the-beta-server-is-full).
 
-**Playing solo?** [Set up NETGRID on your PC](https://github.com/LevelX2/NETGRID/wiki/Installation#one-windows-pc) and [play your first game](https://github.com/LevelX2/NETGRID/wiki/Your-first-game). To watch a game before taking a side, try [AI vs AI](https://github.com/LevelX2/NETGRID/wiki/AI-and-replays#watch-a-game).
+**Playing solo?** Try **Human vs AI** as the Runner or the Corp. You can also [play offline on Windows](https://github.com/LevelX2/NETGRID/wiki/Installation#one-windows-pc) or [watch two AIs play](https://github.com/LevelX2/NETGRID/wiki/AI-and-replays#watch-a-game).
+
+**Playing with a friend?** [Create a game and share its link](https://github.com/LevelX2/NETGRID/wiki/Your-first-game#invite-a-friend). If you’ve received a link, open it in your browser and sign in on the same server.
 
 ## Contents
 
@@ -30,8 +34,8 @@ Play on a **phone, tablet or desktop**. Use touch controls to arrange your cards
 
 | Guide | What you can do |
 | --- | --- |
-| [Server administration](https://github.com/LevelX2/NETGRID/wiki/Server-administration) | Invite players, plan downtime and choose the right update procedure. |
-| [FAQ and troubleshooting](https://github.com/LevelX2/NETGRID/wiki/FAQ-and-troubleshooting) | Resolve problems with connections, decks, images and replays. |
+| [Server administration](https://github.com/LevelX2/NETGRID/wiki/Server-administration) | Open registration, invite players, plan downtime and choose the right update procedure. |
+| [FAQ and troubleshooting](https://github.com/LevelX2/NETGRID/wiki/FAQ-and-troubleshooting) | Get help with sign-in, the waiting list, decks and replays or send feedback. |
 
 ### About NETGRID
 
