@@ -11,6 +11,7 @@
 - [Deck building](https://github.com/LevelX2/NETGRID/wiki/Deck-building)
 - [Personal card images](https://github.com/LevelX2/NETGRID/wiki/Personal-card-images)
 - [AI and replays](https://github.com/LevelX2/NETGRID/wiki/AI-and-replays)
+- [How the AI makes decisions](https://github.com/LevelX2/NETGRID/wiki/How-the-AI-makes-decisions)
 
 **Hosting and help**
 

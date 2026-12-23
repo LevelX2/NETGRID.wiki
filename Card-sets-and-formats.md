@@ -6,7 +6,7 @@ For a first game, choose **Original Set** under **Card pool** and **Unlimited** 
 
 ## Cards on screen
 
-You can choose the card language separately from the interface language. Go to **Options → Cards → Language of cards** to read the cards in English, German or French.
+You can choose the card language separately from the interface language. Go to **Options → Cards → Language of cards** to read the cards in English, German or French. Under **Card preview**, set **Preview language** separately if you prefer to read a larger version in another language.
 
 [Personal image packs](https://github.com/LevelX2/NETGRID/wiki/Personal-card-images) let you play with your own scans. Scans keep their printed language. If an older printing differs from the current rules, the game follows the rules engine.
 

@@ -1,6 +1,6 @@
 # Installation and hosting
 
-**Just want to play?** Open the [public beta](https://netgrid-game.de/) in your browser and click **Register**. Choose a username, display name and password. No installation or invitation code is needed. You can go straight to [your first game](https://github.com/LevelX2/NETGRID/wiki/Your-first-game) when a player slot is available.
+**Just want to play?** Open [netgrid-game.de](https://netgrid-game.de/) in your browser and [register](https://github.com/LevelX2/NETGRID/wiki/FAQ-and-troubleshooting#how-do-i-join-the-public-beta). No installation or invitation code is needed. You can go straight to [your first game](https://github.com/LevelX2/NETGRID/wiki/Your-first-game) when a player slot is available.
 
 Install NETGRID if you want to play offline, host friends on your home network or run your own server. Only the host needs to install it.
 

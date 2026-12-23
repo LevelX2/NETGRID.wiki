@@ -6,11 +6,11 @@ NETGRID lets you play the classic Netrunner card game in a browser. As the Runne
 
 Play on a **phone, tablet or desktop**. Use touch controls to arrange your cards, or move the game log and card preview to a second monitor. [See how the board adapts to your screen](https://github.com/LevelX2/NETGRID/wiki/Your-first-game#phones-tablets-and-desktops).
 
-**New to the beta?** Click **Play online** above and choose **Register**. Pick a username, display name and password. You’re signed in automatically. You don’t need an invitation code or a download. If all slots are taken, you can still register and [wait for a slot](https://github.com/LevelX2/NETGRID/wiki/FAQ-and-troubleshooting#what-if-the-beta-server-is-full).
+**New to the beta?** Click **Play online** above and choose **Register**. If prompted, follow the link in your email. Then pick a username, display name and password. You’re signed in automatically. You don’t need an invitation code or a download. If all slots are taken, you can still register and [wait for a slot](https://github.com/LevelX2/NETGRID/wiki/FAQ-and-troubleshooting#what-if-the-beta-server-is-full).
 
-**Playing solo?** Try **Human vs AI** as the Runner or the Corp. You can [review your game afterwards](https://github.com/LevelX2/NETGRID/wiki/AI-and-replays#review-a-finished-game). A [local Windows installation](https://github.com/LevelX2/NETGRID/wiki/Installation#one-windows-pc) also lets you [watch two AIs play](https://github.com/LevelX2/NETGRID/wiki/AI-and-replays#watch-a-game).
+**Playing solo?** Open **Play → Human vs AI** as the Runner or the Corp. You can [review your game afterwards](https://github.com/LevelX2/NETGRID/wiki/AI-and-replays#review-a-finished-game). A [local Windows installation](https://github.com/LevelX2/NETGRID/wiki/Installation#one-windows-pc) also lets you [watch two AIs play](https://github.com/LevelX2/NETGRID/wiki/AI-and-replays#watch-a-game).
 
-**Playing with a friend?** [Create a game and share its link](https://github.com/LevelX2/NETGRID/wiki/Your-first-game#invite-a-friend). If you’ve received a link, open it in your browser and sign in on the same server.
+**Playing with a friend?** [Create a private lobby and share its link](https://github.com/LevelX2/NETGRID/wiki/Your-first-game#invite-a-friend). If you’ve received a link, open it in your browser and sign in on the same server.
 
 ## Contents
 
@@ -41,7 +41,7 @@ Play on a **phone, tablet or desktop**. Use touch controls to arrange your cards
 
 | Guide | What you can do |
 | --- | --- |
-| [How the AI makes decisions](https://github.com/LevelX2/NETGRID/blob/main/docs/wiki/How-the-AI-makes-decisions.md) | Explore a run from each side's point of view and see why a plan can change. |
+| [How the AI makes decisions](https://github.com/LevelX2/NETGRID/wiki/How-the-AI-makes-decisions) | Explore a run from each side's point of view and see why a plan can change. |
 | [Technical overview](https://github.com/LevelX2/NETGRID/wiki/Technical-overview) | Follow an action through the engine and see what each player and the AI can know. |
 | [Roadmap](https://github.com/LevelX2/NETGRID/wiki/Roadmap) | Explore plans for the interface, AI, Sealed, Draft, tournaments, rankings and updates. |
 

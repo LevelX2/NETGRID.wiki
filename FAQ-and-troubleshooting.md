@@ -4,7 +4,7 @@
 
 ### How do I join the public beta?
 
-Open [netgrid-game.de](https://netgrid-game.de/) in your browser. Choose **Register**, enter a username, display name and password, and confirm the password. Use a unique password with at least 15 characters and leave out the word NETGRID. You’re signed in automatically. You don’t need an invitation code or an email address to register.
+Open [netgrid-game.de](https://netgrid-game.de/) in your browser. Choose **Register** and follow the steps. If the page asks for your email address, open the link you receive within 30 minutes and check your spam folder if it doesn’t arrive. Then choose a username, display name and password. Use a unique password with at least 15 characters and leave out the word NETGRID. You’re signed in automatically. You don’t need an invitation code.
 
 ### What if the beta server is full?
 
@@ -14,7 +14,7 @@ Keep the tab open. When a slot is offered to you, click **Accept slot** before t
 
 ### How can I reset my password?
 
-While signed in, add and verify an email address under **Security**. If you forget your password later, select **Forgot password?** on the sign-in page. If you haven’t verified an address and can’t sign in, ask the server administrator for help.
+If you didn’t confirm an email address when registering, add and verify one under **Security** while signed in. If you forget your password later, select **Forgot password?** on the sign-in page. If you haven’t verified an address and can’t sign in, ask the server administrator for help.
 
 ### Do I need to install NETGRID to accept an invitation?
 
@@ -52,7 +52,7 @@ Check **Options → Cards → Preferred image source**. Select **Personal import
 
 ### Why can I see a result but no replay?
 
-Statistics can outlive the recorded steps. Look for **View replay** on the completed game. To keep another game available through routine cleanup, see [Keep a game for later](https://github.com/LevelX2/NETGRID/wiki/AI-and-replays#keep-a-game-for-later).
+[Private games](https://github.com/LevelX2/NETGRID/wiki/Your-first-game#invite-a-friend) have no public replay. For public games, statistics can outlive the recorded steps. Look for **View replay** on the completed game. To keep another game available through routine cleanup, see [Keep a game for later](https://github.com/LevelX2/NETGRID/wiki/AI-and-replays#keep-a-game-for-later).
 
 ### Why can’t I select a new release on the server?
 
