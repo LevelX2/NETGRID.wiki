@@ -8,7 +8,7 @@ Play on a **phone, tablet or desktop**. Use touch controls to arrange your cards
 
 **New to the beta?** Click **Play online** above and choose **Register**. Pick a username, display name and password. You’re signed in automatically. You don’t need an invitation code or a download. If all slots are taken, you can still register and [wait for a slot](https://github.com/LevelX2/NETGRID/wiki/FAQ-and-troubleshooting#what-if-the-beta-server-is-full).
 
-**Playing solo?** Try **Human vs AI** as the Runner or the Corp. You can also [play offline on Windows](https://github.com/LevelX2/NETGRID/wiki/Installation#one-windows-pc) or [watch two AIs play](https://github.com/LevelX2/NETGRID/wiki/AI-and-replays#watch-a-game).
+**Playing solo?** Try **Human vs AI** as the Runner or the Corp. You can [review your game afterwards](https://github.com/LevelX2/NETGRID/wiki/AI-and-replays#review-a-finished-game). A [local Windows installation](https://github.com/LevelX2/NETGRID/wiki/Installation#one-windows-pc) also lets you [watch two AIs play](https://github.com/LevelX2/NETGRID/wiki/AI-and-replays#watch-a-game).
 
 **Playing with a friend?** [Create a game and share its link](https://github.com/LevelX2/NETGRID/wiki/Your-first-game#invite-a-friend). If you’ve received a link, open it in your browser and sign in on the same server.
 
@@ -28,7 +28,7 @@ Play on a **phone, tablet or desktop**. Use touch controls to arrange your cards
 | [Card sets and formats](https://github.com/LevelX2/NETGRID/wiki/Card-sets-and-formats) | Choose your card pool and compare Unlimited, Revised Constructed and 1/15. |
 | [Deck building](https://github.com/LevelX2/NETGRID/wiki/Deck-building) | Adapt a standard deck and check why a saved deck may be unavailable. |
 | [Personal card images](https://github.com/LevelX2/NETGRID/wiki/Personal-card-images) | Use your own scans, switch artwork and keep a backup. |
-| [AI and replays](https://github.com/LevelX2/NETGRID/wiki/AI-and-replays) | Pause a simulation or revisit a turning point in a finished game. |
+| [AI and replays](https://github.com/LevelX2/NETGRID/wiki/AI-and-replays) | Review a decision from either side and see where AI vs AI is available. |
 
 ### Hosting and help
 
@@ -41,6 +41,7 @@ Play on a **phone, tablet or desktop**. Use touch controls to arrange your cards
 
 | Guide | What you can do |
 | --- | --- |
+| [How the AI makes decisions](https://github.com/LevelX2/NETGRID/blob/main/docs/wiki/How-the-AI-makes-decisions.md) | Explore a run from each side's point of view and see why a plan can change. |
 | [Technical overview](https://github.com/LevelX2/NETGRID/wiki/Technical-overview) | Follow an action through the engine and see what each player and the AI can know. |
 | [Roadmap](https://github.com/LevelX2/NETGRID/wiki/Roadmap) | Explore plans for the interface, AI, Sealed, Draft, tournaments, rankings and updates. |
 
