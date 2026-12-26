@@ -21,4 +21,5 @@
 **About NETGRID**
 
 - [Technical overview](https://github.com/LevelX2/NETGRID/wiki/Technical-overview)
+- [Release History](https://github.com/LevelX2/NETGRID/wiki/Release-History)
 - [Roadmap](https://github.com/LevelX2/NETGRID/wiki/Roadmap)

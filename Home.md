@@ -43,6 +43,7 @@ Play on a **phone, tablet or desktop**. Use touch controls to arrange your cards
 | --- | --- |
 | [How the AI makes decisions](https://github.com/LevelX2/NETGRID/wiki/How-the-AI-makes-decisions) | Explore a run from each side's point of view and see why a plan can change. |
 | [Technical overview](https://github.com/LevelX2/NETGRID/wiki/Technical-overview) | Follow an action through the engine and see what each player and the AI can know. |
+| [Release History](https://github.com/LevelX2/NETGRID/wiki/Release-History) | See what changed in each beta and stable release, and find the downloads. |
 | [Roadmap](https://github.com/LevelX2/NETGRID/wiki/Roadmap) | Explore plans for the interface, AI, Sealed, Draft, tournaments, rankings and updates. |
 
 [Project overview](https://github.com/LevelX2/NETGRID#readme) · [Releases and downloads](https://github.com/LevelX2/NETGRID/releases)
